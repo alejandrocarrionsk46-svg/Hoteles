@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Costa Esmeralda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>Hotel Costa Esmeralda</h1>
+            <p>Elegancia, confort y experiencias inolvidables frente al mar.</p>
+            <a href="#galeria" class="btn-primario">Descubrir el hotel</a>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="logo">Costa Esmeralda</div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#galeria">Instalaciones</a></li>
+            <li><a href="#habitaciones">Habitaciones</a></li>
+            <li><a href="#buffet">Gastronomía</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main id="inicio">
+        <section id="galeria" class="seccion">
+            <h2>Nuestras instalaciones</h2>
+            <div class="grid-imagenes">
+                <!-- Piscina -->
+                <figure class="card">
+                    <img src="imagen1.jpg" alt="Piscina infinita del Hotel Costa Esmeralda al atardecer">
+                    <figcaption>
+                        <h3>Piscina infinita frente al mar</h3>
+                        <p>
+                            Disfruta de una espectacular piscina infinita con vista directa al océano, rodeada de 
+                            cómodas tumbonas y áreas sombreadas. El ambiente combina música suave, servicio de 
+                            bar personalizado y una iluminación nocturna que crea un escenario perfecto para 
+                            relajarte o compartir momentos especiales.
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <!-- Jacuzzi -->
+                <figure class="card">
+                    <img src="imagen4.jpg" alt="Jacuzzi de lujo con iluminación tenue y velas decorativas">
+                    <figcaption>
+                        <h3>Jacuzzi de lujo</h3>
+                        <p>
+                            Nuestro jacuzzi climatizado está diseñado para brindarte una experiencia de bienestar 
+                            total. Chorros de hidromasaje, iluminación ambiental y un entorno íntimo te permiten 
+                            desconectar del estrés diario y disfrutar de un momento de calma y confort absoluto.
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <!-- Habitaciones -->
+                <figure class="card" id="habitaciones">
+                    <img src="imagen2.jpg" alt="Habitación moderna con cama king, balcón y vista al mar">
+                    <figcaption>
+                        <h3>Habitaciones elegantes y acogedoras</h3>
+                        <p>
+                            Las habitaciones del Hotel Costa Esmeralda combinan diseño contemporáneo y calidez. 
+                            Cuentan con camas king size, ropa de cama de alta calidad, balcones privados con vista 
+                            al mar, escritorio de trabajo, Wi‑Fi de alta velocidad y detalles decorativos que 
+                            crean un ambiente sofisticado y relajante.
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <!-- Mesa buffet -->
+                <figure class="card" id="buffet">
+                    <img src="imagen3.jpg" alt="Mesa buffet variada con platos gourmet y postres">
+                    <figcaption>
+                        <h3>Mesa buffet gourmet</h3>
+                        <p>
+                            Nuestra mesa buffet ofrece una amplia selección de platos internacionales y especialidades 
+                            locales, preparados con ingredientes frescos y de primera calidad. Desde desayunos 
+                            abundantes hasta cenas temáticas, cada detalle está pensado para deleitar tu paladar 
+                            con una presentación impecable y un servicio excepcional.
+                        </p>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion contacto">
+            <h2>Contacto y reservas</h2>
+            <p>
+                ¿Listo para vivir la experiencia Costa Esmeralda? Escríbenos para consultar disponibilidad, 
+                tarifas especiales y paquetes personalizados.
+            </p>
+            <form class="form-contacto">
+                <div class="campo">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre">
+                </div>
+                <div class="campo">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" placeholder="tucorreo@ejemplo.com">
+                </div>
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="4" placeholder="Cuéntanos qué tipo de estancia deseas."></textarea>
+                </div>
+                <button type="submit" class="btn-primario">Enviar consulta</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Hotel Costa Esmeralda · Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
